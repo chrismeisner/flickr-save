@@ -13,6 +13,11 @@ export default function Home() {
             <p className="text-base font-semibold">Flickr Save</p>
           </div>
         </div>
+        <nav className="flex items-center gap-4 text-sm text-neutral-700">
+          <a className="transition hover:text-black" href="/privacy">
+            Privacy
+          </a>
+        </nav>
       </header>
 
       <main className="mx-auto flex w-full max-w-5xl flex-1 px-6 pb-16">
